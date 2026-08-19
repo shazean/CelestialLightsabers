@@ -1,0 +1,23 @@
+{
+  "type": "celestial_lightsabers:dyed_crafting",
+  "pattern": [
+    "D",
+    "K",
+    "H"
+  ],
+  "key": {
+    "D": {
+      "item": "celestialexploration:titania_dust"
+    },
+    "K": {
+      "item": "celestial_lightsabers:kyber_crystal"
+    },
+    "H": {
+      "item": "celestialexploration:steel_ingot"
+    }
+  },
+  "result": {
+    "item": "celestial_lightsabers:steel_lightsaber"
+  },
+  "color": "pink"
+}

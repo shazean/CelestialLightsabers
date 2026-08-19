@@ -1,0 +1,11 @@
+{
+  "parent": "celestial_lightsabers:item/lightsaber",
+  "textures": {
+    "layer0": "celestial_lightsabers:item/cyan_blade",
+    "layer1": "celestial_lightsabers:item/copper_hilt"
+  },
+  "loader": "forge:item-layers",
+  "fullbright_layers": [
+    0
+  ]
+}

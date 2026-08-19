@@ -1,0 +1,23 @@
+{
+  "type": "celestial_lightsabers:dyed_crafting",
+  "pattern": [
+    "D",
+    "K",
+    "H"
+  ],
+  "key": {
+    "D": {
+      "item": "celestialexploration:titan_dust"
+    },
+    "K": {
+      "item": "celestial_lightsabers:kyber_crystal"
+    },
+    "H": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "item": "celestial_lightsabers:iron_lightsaber"
+  },
+  "color": "yellow"
+}

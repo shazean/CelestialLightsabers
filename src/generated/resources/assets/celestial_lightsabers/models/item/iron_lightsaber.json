@@ -1,0 +1,109 @@
+{
+  "parent": "celestial_lightsabers:item/lightsaber",
+  "textures": {
+    "layer0": "celestial_lightsabers:item/green_blade",
+    "layer1": "celestial_lightsabers:item/iron_hilt"
+  },
+  "loader": "forge:item-layers",
+  "fullbright_layers": [
+    0
+  ],
+  "overrides": [
+    {
+      "predicate": {
+        "minecraft:color": 0.0
+      },
+      "model": "celestial_lightsabers:item/white_iron_lightsaber"
+    },
+    {
+      "predicate": {
+        "minecraft:color": 0.0625
+      },
+      "model": "celestial_lightsabers:item/orange_iron_lightsaber"
+    },
+    {
+      "predicate": {
+        "minecraft:color": 0.125
+      },
+      "model": "celestial_lightsabers:item/magenta_iron_lightsaber"
+    },
+    {
+      "predicate": {
+        "minecraft:color": 0.1875
+      },
+      "model": "celestial_lightsabers:item/light_blue_iron_lightsaber"
+    },
+    {
+      "predicate": {
+        "minecraft:color": 0.25
+      },
+      "model": "celestial_lightsabers:item/yellow_iron_lightsaber"
+    },
+    {
+      "predicate": {
+        "minecraft:color": 0.3125
+      },
+      "model": "celestial_lightsabers:item/lime_iron_lightsaber"
+    },
+    {
+      "predicate": {
+        "minecraft:color": 0.375
+      },
+      "model": "celestial_lightsabers:item/pink_iron_lightsaber"
+    },
+    {
+      "predicate": {
+        "minecraft:color": 0.4375
+      },
+      "model": "celestial_lightsabers:item/gray_iron_lightsaber"
+    },
+    {
+      "predicate": {
+        "minecraft:color": 0.5
+      },
+      "model": "celestial_lightsabers:item/light_gray_iron_lightsaber"
+    },
+    {
+      "predicate": {
+        "minecraft:color": 0.5625
+      },
+      "model": "celestial_lightsabers:item/cyan_iron_lightsaber"
+    },
+    {
+      "predicate": {
+        "minecraft:color": 0.625
+      },
+      "model": "celestial_lightsabers:item/purple_iron_lightsaber"
+    },
+    {
+      "predicate": {
+        "minecraft:color": 0.6875
+      },
+      "model": "celestial_lightsabers:item/blue_iron_lightsaber"
+    },
+    {
+      "predicate": {
+        "minecraft:color": 0.75
+      },
+      "model": "celestial_lightsabers:item/brown_iron_lightsaber"
+    },
+    {
+      "predicate": {
+        "minecraft:color": 0.8125
+      },
+      "model": "celestial_lightsabers:item/green_iron_lightsaber"
+    },
+    {
+      "predicate": {
+        "minecraft:color": 0.875
+      },
+      "model": "celestial_lightsabers:item/red_iron_lightsaber"
+    },
+    {
+      "predicate": {
+        "minecraft:color": 0.9375
+      },
+      "model": "celestial_lightsabers:item/black_iron_lightsaber"
+    }
+  ]
+}
